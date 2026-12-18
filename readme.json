@@ -1,0 +1,18 @@
+{
+  "name": "Dandadan: Cosmic Drift Developer Hub",
+  "short_name": "Cosmic Drift DDH",
+  "description": "Dandadan: Cosmic Drift - Developer Hub",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#09090D",
+  "theme_color": "#A80032",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
